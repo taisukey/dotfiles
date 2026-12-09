@@ -6,4 +6,4 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"
 
 # Added by Antigravity CLI installer
-export PATH="/Users/taisukeyanase/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"

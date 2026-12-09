@@ -15,7 +15,7 @@ path_prepend "/opt/homebrew/bin"
 path_prepend "/usr/local/bin"
 
 # pnpm
-export PNPM_HOME="/Users/taisukeyanase/Library/pnpm"
+export PNPM_HOME="$HOME/Library/pnpm"
 path_prepend "$PNPM_HOME"
 
 # npm global
@@ -41,7 +41,7 @@ autoload -Uz compinit && compinit -C
 
 
 # Added by Antigravity CLI installer
-export PATH="/Users/taisukeyanase/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # === nvm ===
 export NVM_DIR="$HOME/.nvm"
