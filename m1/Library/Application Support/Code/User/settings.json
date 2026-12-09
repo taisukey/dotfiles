@@ -1,0 +1,15 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[astro]": {
+    "editor.defaultFormatter": "astro-build.astro-vscode",
+  },
+  "editor.fontFamily": "SF Mono, Menlo, Monaco, monospace",
+  "editor.fontSize": 13,
+  "editor.tabSize": 2,
+  "editor.minimao.enabled": false,
+  "files.autoSave": "onFocusChange",
+  "workbench.startupEditor": "none",
+  "telemetry.telemetryLevel": "off",
+  "workbench.colorTheme": "Light Modern",
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=MiniDLNA (user) - mx Music
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/sbin/minidlnad -d -f /home/taisukey/.config/minidlna/minidlna.conf
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

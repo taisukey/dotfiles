@@ -1,0 +1,11 @@
+[Unit]
+Description=iPad 3 dashboard static server (~/ipad-test)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/taisukey/ipad-test/paste_server.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

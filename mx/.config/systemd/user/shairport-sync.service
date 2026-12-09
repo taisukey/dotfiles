@@ -1,0 +1,13 @@
+[Unit]
+Description=Shairport Sync - AirPlay Audio Receiver (user, Bose via PipeWire Pulse)
+After=pipewire-pulse.service wireplumber.service avahi-daemon.service
+Wants=pipewire-pulse.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/shairport-sync -c /home/taisukey/.config/shairport-sync/shairport-sync.conf
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,6 @@
+# Pluggable devices are handled by uDev, they are not in fstab
+UUID=2e775bc3-d40a-4f8c-b91d-5989668b98d7 / ext4 noatime 1 1
+UUID=0EDB-4AFB /boot/efi vfat noatime,dmask=0002,fmask=0113 0 0
+/swap/swap swap swap defaults 0 0
+UUID=793f860c-06c4-49eb-b44f-dcb89a84732e /srv/timemachine ext4 defaults,nofail,x-systemd.automount,x-systemd.idle-timeout=10 0 2
+UUID=b37661ea-f5ef-4ecd-9aa4-28fadf4ae425 /srv/toshiba ext4 defaults,nofail,x-systemd.automount,x-systemd.idle-timeout=10 0 2

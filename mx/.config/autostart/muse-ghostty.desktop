@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Ghostty (Muse autostart)
+Comment=Terminal at login, started immediately
+Exec=/usr/bin/ghostty --gtk-single-instance=true
+Icon=com.mitchellh.ghostty
+Terminal=false
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Brave (Muse autostart)
+Comment=Brave at login, delayed 20s to spread startup load
+Exec=sh -c "sleep 20; exec /usr/bin/brave-browser-stable"
+Icon=brave-browser
+Terminal=false
+X-GNOME-Autostart-enabled=true
