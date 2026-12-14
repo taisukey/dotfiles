@@ -32,8 +32,8 @@ eval "$(starship init zsh)"
 [ -f ~/.config/secrets.env ] && source ~/.config/secrets.env
 
 # === Aliases（muse-scripts で共通管理） ===
-[ -f ~/muse-scripts/shell/aliases-common.sh ] && source ~/muse-scripts/shell/aliases-common.sh
-[ -f ~/muse-scripts/shell/aliases-macos.sh ] && source ~/muse-scripts/shell/aliases-macos.sh
+[ -f ~/muse-work/muse-scripts/shell/aliases-common.sh ] && source ~/muse-work/muse-scripts/shell/aliases-common.sh
+[ -f ~/muse-work/muse-scripts/shell/aliases-macos.sh ] && source ~/muse-work/muse-scripts/shell/aliases-macos.sh
 
 # grok completions
 fpath=(~/.grok/completions/zsh $fpath)
