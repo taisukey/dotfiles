@@ -1,0 +1,43 @@
+{
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "[astro]": {
+        "editor.defaultFormatter": "astro-build.astro-vscode"
+    },
+    "editor.fontFamily": "SF Mono, Menlo, Monaco, monospace",
+    "editor.fontSize": 13,
+    "editor.tabSize": 2,
+    "editor.minimap.enabled": true,
+    "files.autoSave": "onFocusChange",
+    "workbench.startupEditor": "none",
+    "telemetry.telemetryLevel": "off",
+    "workbench.colorTheme": "Light Modern",
+    "basedpyright.analysis.typeCheckingMode": "basic",
+    "vscode-mcp-server.defaultEnabled": true,
+    "vscode-mcp-server.auth.mode": "static-token",
+    "vscode-mcp-server.auth.staticToken": "<REDACTED - regenerate on restore>",
+    "vscode-mcp-server.toolListing": "full",
+    "vscode-mcp-server.enabledTools": {
+        "file": false,
+        "edit": false,
+        "shell": false,
+        "memory": false,
+        "test": false,
+        "git": false,
+        "documentation": false,
+        "database": false,
+        "productivity": false,
+        "security": false,
+        "performance": false,
+        "refactoring": false,
+        "frontend": false,
+        "workflow": false,
+        "advanced": false,
+        "skills": false,
+        "ocr": false,
+        "browser": false,
+        "diagnostics": true,
+        "symbol": true
+    },
+    "editor.accessibilitySupport": "on"
+}

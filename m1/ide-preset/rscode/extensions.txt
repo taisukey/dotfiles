@@ -1,0 +1,13 @@
+astro-build.astro-vscode@2.17.7
+bierner.markdown-mermaid@1.32.1
+dbaeumer.vscode-eslint@3.0.34
+detachhead.basedpyright@1.40.2
+editorconfig.editorconfig@0.18.2
+esbenp.prettier-vscode@12.4.0
+github.vscode-pull-request-github@0.174.0
+ms-python.debugpy@2026.6.0
+ms-python.python@2026.14.0
+ms-python.vscode-python-envs@1.46.0
+ms-vscode.live-server@0.4.20
+romixo.vscodium-mcp-server@0.20.50
+vscode.github-authentication@1.95.3

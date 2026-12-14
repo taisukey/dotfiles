@@ -1,0 +1,7 @@
+ShowBuildOperationDuration = 1
+DVTTextShowLineNumbers = 1
+DVTTextShowFoldingSidebar = 1
+DVTTextShowMinimap = 1
+IDETrimTrailingWhitespace = 1
+XCFontAndColorCurrentTheme = Default (Light).xccolortheme
+ConnectHardwareKeyboard = 1
